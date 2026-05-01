@@ -1,0 +1,42 @@
+# .gitignore for Go chess library
+
+# Binaries
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+
+# Build artifacts
+/dist/
+/bin/
+/build/
+
+# Test coverage
+/coverage.out
+/coverage.html
+
+# Go workspace files
+go.work
+go.work.sum
+
+# IDE / Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS-specific
+.DS_Store
+Thumbs.db
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Log files
+*.log

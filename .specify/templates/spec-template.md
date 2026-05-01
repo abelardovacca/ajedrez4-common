@@ -90,6 +90,19 @@
 - **FR-004**: System MUST [data requirement, e.g., "persist user preferences"]
 - **FR-005**: System MUST [behavior, e.g., "log all security events"]
 
+### Constitution Alignment *(mandatory)*
+
+- **CA-001 (Domain Integrity)**: Requirement boundaries MUST keep chess rules and
+  invariants in domain/use case definitions, independent of transport and storage.
+- **CA-002 (Clean Architecture)**: External frameworks, protocols, and persistence
+  MUST be expressed through adapters/ports and MUST NOT leak into domain entities.
+- **CA-003 (Test-First Evidence)**: Specification MUST define fail-first test
+  scenarios for unit, contract, and integration levels where applicable.
+- **CA-004 (Contract Compatibility)**: Any client-server API or protocol change
+  MUST include versioning and backward-compatibility expectations.
+- **CA-005 (Operational Quality)**: Specification MUST define logging,
+  observability, and performance expectations for gameplay-critical paths.
+
 *Example of marking unclear requirements:*
 
 - **FR-006**: System MUST authenticate users via [NEEDS CLARIFICATION: auth method not specified - email/password, SSO, OAuth?]
